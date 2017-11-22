@@ -8,4 +8,5 @@
 ## Examples:
 
 `$ cash 10 usd pln rub jpy`
+or
 `$ cash -h`
