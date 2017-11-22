@@ -1,1 +1,1 @@
-cash-cli
+MIT © [Antoni Kepinski](https://akepinski.me)
